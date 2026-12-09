@@ -1,0 +1,27 @@
+﻿来源编号,CSV行号,英文,中文原文,大陆译名,原因,原始记录
+15158,1065,,,,缺少英文/中文或列数异常,"{""序號"": """", ""英文名稱"": """", ""中文名稱"": """", ""來源網站"": ""https://terms.naer.edu.tw/""}"
+15159,120,anion,陰離子 {負離子},<p>阴离子，负离子</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15159,196,bidentate,二牙團；雙牙團,<p>二合的；双配位基的</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15159,607,fullerenes,富勒烯類,<p>富勒烯</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15159,625,giant fullerenes,巨富勒烯類,<p>巨富勒烯</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15159,904,metalloid,類金屬[元素],<p>类金属</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,447,anion,陰離子 {負離子},<p>阴离子</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,871,benzotriazine,苯并三[氮]𠯤,<p>苯并三嗪</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,1328,catenane,鎖鏈烷；交環烷,<p>索烃</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,1340,cation,陽離子 {正離子},<p>阳离子</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,4716,ligand field stabilization energy{= LFSE},配位場穩定能,<p>配位场稳定化能</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,5108,metallocene,二茂金屬；金屬莘,<p>茂金屬；金屬茂</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,5113,metalloid,類金屬[元素],<p>半金属</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,5532,negative ion,負離子 {陰離子},<p>负离子</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15160,9080,triazine,三𠯤,<p>三嗪</p>,原表含HTML标记，参考译名已清理；原字段保留,
+15164,7331,β-furanylboric acid,<I>β-呋喃硼酸</I>,,原表含HTML标记，参考译名已清理；原字段保留,
+N_ORGANIC,814,<em>m</em>-phthalic acid; isophthalic acid,間-酞酸；間-苯二甲酸；異酞酸,,原表含HTML标记，参考译名已清理；原字段保留,
+N_ORGANIC,8967,<em>m</em>-benzenedicarboxylic acid; isophthalic acid,間-苯二甲酸；異酞酸,,原表含HTML标记，参考译名已清理；原字段保留,
+N_CE_CROSS,695,anthracene oil,蒽油,<p>蒽油</p>,原表含HTML标记，参考译名已清理；原字段保留,
+N_CE_CROSS,12976,vancomycin,萬古菌素,<p>万古霉素</p>,原表含HTML标记，参考译名已清理；原字段保留,
+N_ENV,42,"desulfurization； desulfuration；
+desulphurization",脫硫,脱硫,含换行,
+N_ENV,57,"ecological disturbance；
+ecological imbalance",生態擾動,生态失调,含换行,
+N_ENV,146,"inhalable particulate（IP）；
+respirable particulate matter",可吸入粒狀物,可吸入颗粒物,含换行,

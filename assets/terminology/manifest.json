@@ -1,0 +1,41 @@
+{
+  "snapshot_date": "2026-12-09",
+  "provider": "國家教育研究院",
+  "records": 161508,
+  "core_records": 95992,
+  "records_with_mainland_translation": 33140,
+  "independent_concept_count": null,
+  "usage": "Bundled offline snapshot. Do not automatically download or update. See source guide and source catalog for provenance and licenses.",
+  "files": [
+    {
+      "file": "01_化工及相关领域_中英总表.csv",
+      "bytes": 29886150,
+      "sha256": "3a0cd56aefac521884ab2cc1b69eeb3bf335d73ca6ddbd760099911e684d1095"
+    },
+    {
+      "file": "来源目录.csv",
+      "bytes": 10129,
+      "sha256": "56baa246123ff2a62fe4a5b53d958e39645f5e9d98e9a0d0747eefb35c2e43b1"
+    },
+    {
+      "file": "采集统计.md",
+      "bytes": 2999,
+      "sha256": "6ff5ab21a7464dadb650e6f2ecd4b42f2324d6f14fcfa87d12676f3a11c0ebf8"
+    },
+    {
+      "file": "统计与校验.json",
+      "bytes": 1175,
+      "sha256": "5dfc8ccc312d78a431ad0f957f72ef3c586c60dc4e2e96bc67f02af6ddd57d63"
+    },
+    {
+      "file": "需复核记录.csv",
+      "bytes": 3026,
+      "sha256": "02f7cbc4cc6708aaa0572757ebd69df4efe404dda437884713069b17ab7ac173"
+    },
+    {
+      "file": "使用指南与权威来源.md",
+      "bytes": 13553,
+      "sha256": "425c8d6460736cfe3273aac202c952e6edf43a7d457b559350c75baadb8bd552"
+    }
+  ]
+}
